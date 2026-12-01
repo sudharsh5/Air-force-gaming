@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a12">
+  <title>AIR FORCE GAMING</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">✦ AIR FORCE <span>GAMING</span></a>
+  <nav><a href="#games">GAMES</a><a href="#profile">PROFILE</a><a href="#contact">CONTACT</a></nav>
+  <span id="sessionStatus" class="tag">GUEST MODE</span>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">WELCOME TO THE BATTLE ZONE</p>
+    <h1>PLAY HARD.<br><span>RULE THE</span><br>GAME.</h1>
+    <p>Your personal gaming universe. Sign in to save your profile and favourite games.</p>
+    <a class="button" href="#account">ENTER PLAYER AREA ↘</a>
+  </section>
+
+  <section id="account" class="panel">
+    <p class="eyebrow">PLAYER ACCESS</p><h2>ACCOUNT LOGIN</h2>
+    <div class="form-grid">
+      <label>Email<input id="email" type="email" autocomplete="email" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" minlength="8"></label>
+    </div>
+    <div class="actions">
+      <button id="registerBtn">CREATE ACCOUNT</button>
+      <button id="loginBtn" class="secondary">SIGN IN</button>
+      <button id="resetBtn" class="secondary">RESET PASSWORD</button>
+      <button id="logoutBtn" class="secondary" hidden>SIGN OUT</button>
+    </div>
+    <p id="authStatus" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="games">
+    <p class="eyebrow">THE COLLECTION</p><h2>MY GAME ZONE</h2>
+    <div class="games">
+      <article class="game"><div class="art art-one">01</div><h3>CALL OF DUTY</h3><p>Action / Shooter</p><button class="fav" data-game="call-of-duty">☆ SAVE FAVOURITE</button></article>
+      <article class="game"><div class="art art-two">02</div><h3>MINECRAFT</h3><p>Adventure / Sandbox</p><button class="fav" data-game="minecraft">☆ SAVE FAVOURITE</button></article>
+      <article class="game"><div class="art art-three">03</div><h3>FORZA HORIZON</h3><p>Racing / Open World</p><button class="fav" data-game="forza-horizon">☆ SAVE FAVOURITE</button></article>
+      <article class="game"><div class="art art-four">04</div><h3>EA SPORTS FC</h3><p>Sports / Football</p><button class="fav" data-game="ea-sports-fc">☆ SAVE FAVOURITE</button></article>
+      <article class="game"><div class="art art-five">05</div><h3>VALORANT</h3><p>Action / Tactical</p><button class="fav" data-game="valorant">☆ SAVE FAVOURITE</button></article>
+      <article class="game"><div class="art art-six">06</div><h3>GTA V</h3><p>Adventure / Open World</p><button class="fav" data-game="gta-v">☆ SAVE FAVOURITE</button></article>
+    </div>
+  </section>
+
+  <section id="profile" class="panel">
+    <p class="eyebrow">PLAYER IDENTIFICATION</p><h2>MY PROFILE</h2>
+    <p id="profileInfo">Sign in to load your player profile.</p>
+    <label>Display name<input id="displayName" maxlength="24" placeholder="Your gamer name"></label>
+    <label>About me<textarea id="bio" maxlength="160" rows="3" placeholder="Tell other players about yourself"></textarea></label>
+    <button id="saveProfileBtn">SAVE PROFILE</button>
+    <p id="profileStatus" class="status" role="status" aria-live="polite"></p>
+    <h3>MY SAVED GAMES</h3><ul id="savedGames"><li>Sign in to see favourites.</li></ul>
+  </section>
+
+  <section id="contact" class="panel">
+    <p class="eyebrow">CONNECT WITH THE PLAYER</p><h2>SEND A MESSAGE</h2>
+    <label>Message<textarea id="contactMessage" maxlength="1000" rows="4" placeholder="Write your message (10–1000 characters)"></textarea></label>
+    <button id="sendMessageBtn">TRANSMIT MESSAGE ↗</button>
+    <p id="contactStatus" class="status" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer>AIR FORCE GAMING · ENTER THE GAME. CREATE YOUR LEGACY.</footer>
+<script type="module" src="/js/app.js"></script>
+</body></html>
