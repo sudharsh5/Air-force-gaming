@@ -4,11 +4,14 @@ import { getFirestore } from "https://www.gstatic.com/firebasejs/11.10.0/firebas
 
 // Firebase web config is designed to be public. Protect data with Firestore Rules.
 // Replace every placeholder with values from Firebase Console > Project settings > Your apps.
-const firebaseConfig = {
-  apiKey: "REPLACE_WITH_FIREBASE_API_KEY",
-  authDomain: "REPLACE_WITH_PROJECT_ID.firebaseapp.com",
-  projectId: "REPLACE_WITH_PROJECT_ID",
-  appId: "REPLACE_WITH_FIREBASE_APP_ID"
+ const firebaseConfig = {
+    apiKey: "AIzaSyA4ZFkvTAL_nKh3zYo4DUMyHUZm3EG7XSQ",
+    authDomain: "air-force-gaming.firebaseapp.com",
+    projectId: "air-force-gaming",
+    storageBucket: "air-force-gaming.firebasestorage.app",
+    messagingSenderId: "422898324002",
+    appId: "1:422898324002:web:ce651b4056f2e0daf4307b",
+    measurementId: "G-K1V1L7D3QR"
 };
 
 if (Object.values(firebaseConfig).some(v => v.startsWith("REPLACE_"))) {
