@@ -55,3 +55,4 @@ Create a service account in Google Cloud IAM for this project and grant only the
 - The contact API limits each signed-in account to one message per minute. For a public production launch, also add platform-level abuse protection and monitoring.
 - This starter does not include email delivery, public chat, multiplayer game hosting or an admin dashboard.
 - Use Firebase Emulator Suite and Firestore Rules tests before production launch.
+Deployment test
